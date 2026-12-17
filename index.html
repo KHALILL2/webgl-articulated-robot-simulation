@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2D Articulated Robot Simulation - WebGL 1.0</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>2D Articulated Robot Simulation</h1>
+        <p class="subtitle">WebGL 1.0 &middot; 2D hierarchical 3x3 transformations</p>
+      </header>
+
+      <section class="canvas-wrapper">
+        <canvas id="gl-canvas" width="840" height="520">
+          Your browser does not support HTML5 Canvas and WebGL.
+        </canvas>
+        <p id="webgl-error" class="error-message" hidden>
+          WebGL 1.0 is not available in this browser.
+        </p>
+      </section>
+
+      <section class="controls" aria-label="Robot Controls">
+        <div class="control-group">
+          <h2>Robot &amp; Animation</h2>
+          <div class="button-row">
+            <button type="button" id="btn-move-left">Move Left</button>
+            <button type="button" id="btn-move-right">Move Right</button>
+            <button type="button" id="btn-walk" aria-pressed="false">Walk</button>
+            <button type="button" id="btn-reset" class="btn-secondary">Reset</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>Head</h2>
+          <div class="button-row">
+            <button type="button" id="btn-head-left">Head Left</button>
+            <button type="button" id="btn-head-right">Head Right</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>Left Arm &amp; Elbow</h2>
+          <div class="button-row">
+            <button type="button" id="btn-left-arm-up">Left Arm Up</button>
+            <button type="button" id="btn-left-arm-down">Left Arm Down</button>
+            <button type="button" id="btn-left-elbow-bend">Left Elbow Bend</button>
+            <button type="button" id="btn-left-elbow-straighten">Left Elbow Straighten</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>Right Arm &amp; Elbow</h2>
+          <div class="button-row">
+            <button type="button" id="btn-right-arm-up">Right Arm Up</button>
+            <button type="button" id="btn-right-arm-down">Right Arm Down</button>
+            <button type="button" id="btn-right-elbow-bend">Right Elbow Bend</button>
+            <button type="button" id="btn-right-elbow-straighten">Right Elbow Straighten</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>Legs</h2>
+          <div class="button-row">
+            <button type="button" id="btn-left-leg-forward">Left Leg Forward</button>
+            <button type="button" id="btn-left-leg-back">Left Leg Back</button>
+            <button type="button" id="btn-right-leg-forward">Right Leg Forward</button>
+            <button type="button" id="btn-right-leg-back">Right Leg Back</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
